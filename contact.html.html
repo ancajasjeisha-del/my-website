@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT ME - My Website</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #1e6fd9, #0d47a1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .contact-container {
+            background-color: white;
+            width: 380px;
+            border-radius: 15px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+        }
+        h1 {
+            font-size: 24px;
+            letter-spacing: 2px;
+            color: #1e6fd9;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 18px;
+        }
+        .contact-box {
+            background-color: #1e6fd9;
+            border-radius: 10px;
+            padding: 20px 18px;
+            text-align: left;
+        }
+        .contact-box p {
+            color: white;
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 16px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid rgba(255,255,255,0.6);
+        }
+        .contact-box p:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        .contact-box b {
+            color: white;
+            display: block;
+            margin-bottom: 4px;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+        }
+        .nav-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+        .nav-buttons a {
+            text-decoration: none;
+            color: #1e6fd9;
+            border: 2px solid #1e6fd9;
+            padding: 7px 14px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+        .nav-buttons a:hover {
+            background-color: #1e6fd9;
+            color: white;
+        }
+        .nav-buttons a.active {
+            background-color: #1e6fd9;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contact-container">
+        <h1>CONTACT ME</h1>
+        <p class="subtitle">You can reach me here!</p>
+
+        <div class="contact-box">
+            <p><b>CONTACT #:</b> 09705538368</p>
+            <p><b>EMAIL #:</b> khy122211@gmail.com</p>
+            <p><b>LANDLINE:</b> Brgy 22-C Piapi Blvd D.C</p>
+            <p><b>WEBSITE:</b> khyliedinglasa.davao.com</p>
+        </div>
+
+        <div class="nav-buttons">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT ME</a>
+            <a href="contact.html" class="active">CONTACT ME</a>
+        </div>
+    </div>
+
+</body>
+</html>

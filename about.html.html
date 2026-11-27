@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABOUT ME - My Website</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e6fd9, #0d47a1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .about-container {
+            background-color: white;
+            width: 380px;
+            border-radius: 15px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+        }
+
+        .profile-pic {
+            width: 110px;
+            height: 110px;
+            border: 3px solid #1e6fd9;
+            border-radius: 50%;
+            margin: 0 auto 15px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background-color: #eaf2ff;
+        }
+
+        .profile-pic img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 24px;
+            letter-spacing: 2px;
+            color: #1e6fd9;
+            margin-bottom: 18px;
+        }
+
+        .description-box {
+            background-color: #1e6fd9;
+            border-radius: 10px;
+            padding: 20px 18px;
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        .description-box p {
+            color: white;
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 16px;
+        }
+
+        .description-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .description-box b {
+            color: white;
+            display: block;
+            margin-bottom: 4px;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+        }
+
+        .motto {
+            text-align: center;
+            font-style: italic;
+        }
+
+        .nav-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+
+        .nav-buttons a {
+            text-decoration: none;
+            color: #1e6fd9;
+            border: 2px solid #1e6fd9;
+            padding: 7px 14px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .nav-buttons a:hover {
+            background-color: #1e6fd9;
+            color: white;
+        }
+
+        .nav-buttons a.active {
+            background-color: #1e6fd9;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="about-container">
+
+        <div class="profile-pic">
+            <img src="profile.jpg" alt="My Profile Picture">
+        </div>
+
+        <h1>ABOUT ME</h1>
+
+        <div class="description-box">
+            <p><b>Name:</b> Khylie H. Dinglasa</p>
+            <p><b>Section:</b> 9 - Tesla</p>
+            <p><b>Introduction:</b> Hello, I study at Sta.Ana NHS, where I learn new things, meet some good friends, and I love discovering new things.</p>
+            <p><b>Hobbies & Interests:</b> My hobbies are playing online games, trying new things, and I love using my phone or any gadget.</p>
+            <p><b>Goal in Life:</b> My goal in life is to finish education for my self, family, and especially for my Mama/Mom. Also, I dream about treating my Mama in a nice place or to travel the world with her.</p>
+        </div>
+
+        <div class="description-box">
+            <p><b>My Favorite Artists:</b> Bini, The Weeknd, Avril Lavigne, Oasis, Esramborak, Bruno Mars</p>
+            <p><b>My Favorite Colors:</b> Black, Blue</p>
+            <p class="motto"><b>My Favorite Motto:</b> “Live the life you love, love the life you live”</p>
+        </div>
+
+        <div class="nav-buttons">
+            <a href="index.html">HOME</a>
+            <a href="about.html" class="active">ABOUT ME</a>
+            <a href="contact.html">CONTACT ME</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME - My Website</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+<img src="profile.jpg" alt="Hi, it's me Khyriety!important;">
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e6fd9, #0d47a1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .home-container {
+            background-color: white;
+            width: 380px;
+            border-radius: 15px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+        }
+
+        .profile-pic {
+            width: 110px;
+            height: 110px;
+            border: 3px solid #1e6fd9;
+            border-radius: 50%;
+            margin: 0 auto 12px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background-color: #eaf2ff;
+        }
+
+        .profile-pic img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 24px;
+            letter-spacing: 2px;
+            color: #1e6fd9;
+            margin-bottom: 12px;
+        }
+
+        .description-box {
+            background-color: #1e6fd9;
+            border-radius: 10px;
+            padding: 12px 15px;
+            margin-bottom: 22px;
+        }
+
+        .description-box p {
+            color: white;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        .nav-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .nav-buttons a {
+            text-decoration: none;
+            color: #1e6fd9;
+            border: 2px solid #1e6fd9;
+            padding: 7px 14px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .nav-buttons a:hover {
+            background-color: #1e6fd9;
+            color: white;
+        }
+
+        .nav-buttons a.active {
+            background-color: #1e6fd9;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="home-container">
+
+        <div class="profile-pic">
+            <img src="profile.jpg" alt="My Profile Picture">
+        </div>
+
+        <h1>HOME</h1>
+
+        <div class="description-box">
+            <p>Hello! Welcome to my webpage!</p>
+        </div>
+
+        <div class="nav-buttons">
+            <a href="index.html" class="active">HOME</a>
+            <a href="about.html">ABOUT ME</a>
+            <a href="contact.html">CONTACT ME</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
